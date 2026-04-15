@@ -1,0 +1,195 @@
+{
+  "auditMeta": {
+    "generatedDate": "April 15, 2026",
+    "reportId": "AUD-1776285164637",
+    "confidentialityLabel": "Confidential audit brief",
+    "preparedForLabel": "Specially Prepared for",
+    "currencyCode": "USD",
+    "currencySymbol": "$",
+    "locale": "en-US"
+  },
+  "business": {
+    "name": "Jewls & Jems",
+    "location": "Johannesburg",
+    "logoUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEpThaO372z2kbWCFyrW9DtHloUIFmnJTIL-FbnXTnBUqO_uEzVXurh3xaZ3MQcIN-CEH3Nl6fhJORo2kEYanUuREaAsWS5SFOharr08szd3sVgflvtMnFGsuTae7JEhp9I1EzD=w408-h306-k-no",
+    "industry": "jewelry business",
+    "storeCount": 1,
+    "teamSize": null,
+    "website": "https://jewlsandjems.co.za/",
+    "primaryPhone": "+27 11 880 5835"
+  },
+  "reviews": {
+    "rating": 4.1,
+    "count": 14,
+    "starsDisplay": "★★★★★",
+    "quote1": "Exceptional service and stunning jewelry selection!",
+    "quote2": "Highly recommend for custom pieces and repairs!",
+    "themes": [
+      "Service quality",
+      "Product selection",
+      "Professionalism"
+    ]
+  },
+  "traffic": {
+    "sources": [
+      {
+        "label": "Google Search",
+        "percent": 68,
+        "colorKey": "search"
+      },
+      {
+        "label": "Website",
+        "percent": 22,
+        "colorKey": "website"
+      },
+      {
+        "label": "Direct / Other",
+        "percent": 10,
+        "colorKey": "direct"
+      }
+    ]
+  },
+  "callModel": {
+    "inboundCallsPerWeekMin": 4,
+    "inboundCallsPerWeekMax": 6,
+    "answerRateMin": 34,
+    "answerRateMax": 39,
+    "missedCallsPerWeekMin": 2,
+    "missedCallsPerWeekMax": 4,
+    "answeredCallsPerWeekMin": 1,
+    "answeredCallsPerWeekMax": 3,
+    "missedCallTypeSplit": [
+      {
+        "label": "Pricing inquiries",
+        "percent": 52
+      },
+      {
+        "label": "Custom requests",
+        "percent": 31
+      },
+      {
+        "label": "Appointments",
+        "percent": 17
+      }
+    ]
+  },
+  "revenueModel": {
+    "monthlyLossMin": 1600,
+    "monthlyLossMax": 4000,
+    "monthlyLossMidpoint": 2700,
+    "sixMonthCumulativeLeak": 16200,
+    "lineSeries": [
+      2700,
+      5400,
+      8100,
+      10800,
+      13500,
+      16200
+    ]
+  },
+  "breakdown": {
+    "rows": [
+      {
+        "callType": "Jewelry Inquiries",
+        "weeklyMissedMin": 1,
+        "weeklyMissedMax": 2,
+        "monthlyImpactMin": 1000,
+        "monthlyImpactMax": 2400
+      },
+      {
+        "callType": "Custom & Special Requests",
+        "weeklyMissedMin": 0,
+        "weeklyMissedMax": 2,
+        "monthlyImpactMin": 480,
+        "monthlyImpactMax": 1200
+      },
+      {
+        "callType": "Appointment & Viewing Requests",
+        "weeklyMissedMin": 0,
+        "weeklyMissedMax": 1,
+        "monthlyImpactMin": 240,
+        "monthlyImpactMax": 640
+      }
+    ],
+    "riskBadge": "High-intent calls at risk",
+    "opportunityCards": [
+      {
+        "title": "High-value inquiries",
+        "subtitle": "Pricing, availability & detailed questions",
+        "valueNote": "Highest revenue potential per call",
+        "impactTier": "$",
+        "mobileWidthPercent": 100
+      },
+      {
+        "title": "Custom requests",
+        "subtitle": "Complex orders needing consultation",
+        "valueNote": "Mid-to-high revenue per conversion",
+        "impactTier": "$",
+        "mobileWidthPercent": 88
+      },
+      {
+        "title": "Booking requests",
+        "subtitle": "Appointments & scheduling",
+        "valueNote": "Consistent volume, steady value",
+        "impactTier": "$",
+        "mobileWidthPercent": 76
+      }
+    ]
+  },
+  "comparison": {
+    "currentAnsweredRate": 36,
+    "currentMonthlyLoss": 2700,
+    "projectedAnsweredRate": 98,
+    "projectedMonthlyLoss": 0,
+    "comparisonFootnote": "Based on industry benchmarks and your call volume"
+  },
+  "projection90d": {
+    "answerRateProjected": "98-100%",
+    "monthlyRecoveredProjected": "$2,400 - $3,000",
+    "paybackPeriodProjected": "42-58 days",
+    "barWidths": {
+      "answerRate": "w-[99%]",
+      "monthlyRecovered": "w-[82%]",
+      "paybackPeriod": "w-[68%]"
+    }
+  },
+  "recoveryPlan": {
+    "headline": "Recommended Recovery Plan",
+    "body": "Our AI Assistant will answer every call 24/7, qualify leads, provide information, and book appointments directly into your calendar.",
+    "capabilities": [
+      "24/7 call answering",
+      "Lead qualification",
+      "Appointment booking",
+      "Information delivery"
+    ],
+    "supportingMediaUrl": "/assets/placeholder.gif"
+  },
+  "liveDemo": {
+    "ctaLabel": "Try Fourcee on your phone",
+    "helperCopy": "Uses your public profile & site context. No charge. ~60–90s.",
+    "phoneCountryDefault": "+1",
+    "demoDurationHint": "~60–90s"
+  },
+  "branding": {
+    "theme": {
+      "primary": "#d4af37",
+      "secondary": "#1e293b",
+      "accentGold": "#f5e6c8",
+      "accentSilver": "#94a3b8"
+    },
+    "logoWordmarkUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEpThaO372z2kbWCFyrW9DtHloUIFmnJTIL-FbnXTnBUqO_uEzVXurh3xaZ3MQcIN-CEH3Nl6fhJORo2kEYanUuREaAsWS5SFOharr08szd3sVgflvtMnFGsuTae7JEhp9I1EzD=w408-h306-k-no",
+    "clientLogoUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEpThaO372z2kbWCFyrW9DtHloUIFmnJTIL-FbnXTnBUqO_uEzVXurh3xaZ3MQcIN-CEH3Nl6fhJORo2kEYanUuREaAsWS5SFOharr08szd3sVgflvtMnFGsuTae7JEhp9I1EzD=w408-h306-k-no",
+    "fontHeading": "Inter",
+    "fontBody": "DM Sans"
+  },
+  "compliance": {
+    "dataSourceLine": "Data sourced from your Google Business Profile + public web data + industry benchmarks.",
+    "disclaimerShort": "Estimates based on industry benchmarks",
+    "disclaimerLong": "The ROI calculator and case studies on this site are illustrative only.",
+    "allowedClaims": [
+      "Industry benchmark data",
+      "Public review analysis",
+      "Traffic pattern modeling"
+    ]
+  }
+}
